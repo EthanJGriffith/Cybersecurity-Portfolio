@@ -1,7 +1,6 @@
 SOC L1 Alert Triage (TryHackMe)
-
-**Room:** (https://tryhackme.com/room/socl1alerttriage) · SOC Level 1 · Easy
-**Completed: 12/11/2026
+(https://tryhackme.com/room/socl1alerttriage) · SOC Level 1 · Easy
+Completed: 12/11/2026
 
 ## What I learned
 - **Event vs. alert:** an event is anything a system logs. An alert is an event a SIEM or EDR flags as suspicious.
