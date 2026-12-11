@@ -1,1 +1,23 @@
+SOC L1 Alert Triage (TryHackMe)
 
+**Room:** (https://tryhackme.com/room/socl1alerttriage) · SOC Level 1 · Easy
+**Completed: 12/11/2026
+
+## What I learned
+- **Event vs. alert:** an event is anything a system logs. An alert is an event a SIEM or EDR flags as suspicious.
+- **Alert fields:** time, name, severity, status, verdict, assignee, description and evidence fields (user, host, IP, hash).
+- **Prioritising:** skip alerts someone else owns, then work highest severity first, and oldest first within the same severity.
+
+## How I triage an alert
+1. Claim it: assign it to myself and set it to In Progress.
+2. Investigate: who and what is affected, what happened around it, and what threat intel says about IPs, files or domains.
+3. Decide: mark it True or False Positive, write a short comment explaining why, then close it or escalate it to L2.
+
+## Hands-on
+I worked a queue of realistic alerts in a simulated SIEM dashboard, checked indicators with threat intel, and recorded a verdict for each.
+
+[Screenshot: alert queue goes here]
+
+## Takeaway
+I learned the general framework for using a SIEM and applied it to a simulated enviorment by investigating alerts and deciding wether or not
+they were true postives or false positives
