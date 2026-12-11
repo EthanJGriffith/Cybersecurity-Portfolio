@@ -15,7 +15,6 @@ Completed: 12/11/2026
 ## Hands-on
 I worked a queue of realistic alerts in a simulated SIEM dashboard, checked indicators with threat intel, and recorded a verdict for each.
 
-[Screenshot: alert queue goes here]
 
 ## Takeaway
 I learned the general framework for using a SIEM and applied it to a simulated enviorment by investigating alerts and deciding wether or not
