@@ -1,8 +1,26 @@
-Room: Systems as Attack Vectors
-Date: 10/26/2026
-What I did: Explored and read about how attackers target systems through vulnerabilities and misconfigurations.
-What I learned: Software weaknesses and insecure settings can expose systems to attacks. Patching vulnerabilities and configuring systems securely helps reduce these risks.
+# Systems as Attack Vectors (TryHackMe)
+(https://tryhackme.com/room/systemsattackvectors) · SOC Level 1 · Easy
+Completed: 12/11/2026
 
+## What I learned
+- Systems are high-value targets: a server, VM or cloud platform holds data for many users, so breaking into one does more damage than breaking into one account.
+- How attackers get in: human mistakes (bad USBs, untrusted software, weak passwords), vulnerabilities in software, and supply chain attacks through trusted updates.
+- Vulnerabilities vs. misconfigurations: a vulnerability is a flaw in the code (tracked as a CVE, fixed by a patch). A misconfiguration is a setup mistake, like default passwords or public cloud storage, and patching won't fix it.
+
+## How I'd defend a system
+1. Patch: apply vendor fixes quickly. If no patch exists yet (a zero-day), restrict access and block the attack with a firewall, IPS or WAF.
+2. Harden: find misconfigurations with scans, pentests and audits against standards like CIS Benchmarks, then fix the settings.
+3. Layer defences: combine training, network access limits, antivirus and monitoring, so one failure doesn't mean a breach.
+
+## Hands-on
+I worked two scenarios: responding to alerts on at-risk systems by picking fixes that address the root cause instead of a quick workaround, and reviewing a remediation plan to decide which actions actually improve security.
+
+[Screenshot: practice scenario goes here]
+
+## Takeaway
+I learned that systems as well as humans can provide a path to a successful attack. To minimize this, its a best practice to patch, harden, and layer your defenses.
+
+<sub>No task answers or flags, per TryHackMe guidelines.</sub>
 
 
 
