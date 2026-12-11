@@ -15,7 +15,7 @@ Completed: 12/11/2026
 ## Hands-on
 I worked two scenarios: responding to alerts on at-risk systems by picking fixes that address the root cause instead of a quick workaround, and reviewing a remediation plan to decide which actions actually improve security.
 
-[Screenshot: practice scenario goes here]
+
 
 ## Takeaway
 I learned that systems as well as humans can provide a path to a successful attack. To minimize this, its a best practice to patch, harden, and layer your defenses.
