@@ -1,16 +1,18 @@
-Date 10/17/2026 
+ Humans as Attack Vectors (TryHackMe)
+(https://tryhackme.com/room/humansattackvectors) · SOC Level 1 · Easy
+Completed: 12/11/2026
 
-Room - Humans as attack vectors
+## What I learned
+- The human element: it is often easier to trick a person than to break a system, and one person can open the door to email, databases and the whole network.
+- Social engineering: attackers use trust, urgency, fear and curiosity instead of technical flaws.
+- Common attacks on people: phishing emails, malware lures (fake sites, fake CAPTCHAs, QR codes), deepfakes, impersonating IT staff or colleagues, USB drops, insider threats and fake job offers.
 
-Task 1 - Introduction 
- - Learning Objectives 
-   -Learn the role of the human element in cyber security
-   -Understand the SOC role in detecting and mitigating attacks
-   -Practice the acquired knowledge in two realistic scenarios 
+## How a SOC defends people
+1. Mitigate: lower the risk with anti-phishing filters, antivirus or EDR, and security awareness training.
+2. Verify: "trust but verify" any unusual request before acting on it, especially ones about money or passwords.
+3. Detect and respond: investigate what gets through, then act, for example quarantine a file, block an email or disable an account.
 
-Task 2 - The Humnan Element 
- - I learned about why humans are often targeted in cybersecurity; they are targeted because they save an attacker the hassle of hacking in. 
- - Humans are the weakest link in cybersecurity 
+## Hands-on
+I worked two scenarios: responding to alerts and user reports about employees at risk (a suspicious download, a phishing email, an IT support impersonation and an odd login), and choosing the security policies that best reduce human-targeted risk.
 
-Task 3 - Attacks On Humans 
- - Social Engineering is 
+
