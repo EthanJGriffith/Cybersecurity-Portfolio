@@ -22,7 +22,7 @@ Completed: 12/13/2026
 ## Hands-on
 In a simulated SOC dashboard I triaged alerts, wrote structured reports, escalated a true positive to the right L2 analyst, and chose the right contact for different communication scenarios.
 
-[Screenshot: alert report, saved as screenshots/soc-l1-alert-reporting/report.png]
+
 
 ## Takeaway
 : I learned when and in what situations to escalate an alert to my L2. For documentation its best to follow
