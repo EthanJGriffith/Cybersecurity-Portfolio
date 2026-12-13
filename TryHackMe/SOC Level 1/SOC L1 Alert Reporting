@@ -1,0 +1,29 @@
+# SOC L1 Alert Reporting (TryHackMe)
+
+https://tryhackme.com/room/socl1alertreporting
+
+Completed: 12/13/2026
+
+## What I learned
+- The alert funnel: most alerts are closed at L1, and real or complex threats move up to L2 with a report.
+- Reporting: a good report lets L2, IT or incident responders act without redoing my triage. It is also the lasting record, since alerts are kept longer than raw logs.
+- The Five Ws: Who (user or account), What (actions seen), When (exact times), Where (hosts, IPs, domains) and Why (the reasoning for my verdict, the most important part).
+
+## How I report and escalate
+1. Write it up: fill in the Five Ws with concrete evidence like file names, IPs, URLs and timestamps.
+2. Decide on escalation: escalate when it is a serious attack, needs remediation (isolating a host, resetting a password), involves outside parties, or is beyond what I can judge.
+3. Hand off: assign the alert to the on-shift L2 analyst and tell them directly.
+
+## Communicating in a SOC
+- L2 not responding: after a set wait, go to L3 or the manager.
+- Possible account compromise: confirm with the user through another channel, like a phone call.
+- Too many alerts, a missed attack, or broken logs: tell L2 or the SOC engineer right away.
+
+## Hands-on
+In a simulated SOC dashboard I triaged alerts, wrote structured reports, escalated a true positive to the right L2 analyst, and chose the right contact for different communication scenarios.
+
+[Screenshot: alert report, saved as screenshots/soc-l1-alert-reporting/report.png]
+
+## Takeaway
+: I learned when and in what situations to escalate an alert to my L2. For documentation its best to follow
+the 5 W's.
