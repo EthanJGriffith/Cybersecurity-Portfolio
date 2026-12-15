@@ -1,0 +1,24 @@
+# SOC Workbooks and Lookups 
+
+https://tryhackme.com/room/socworkbookslookups
+
+Completed: 12/14/2026
+## What I learned
+- Identity list: shows who a user is, what their job is and what they can access. It tells me if an action makes sense for that person.
+- Asset list: shows what each computer or server is for and how important it is. It tells me where something happened.
+- Network map: a picture of the network that shows how systems connect. It helps me see where an IP belongs and how an attacker could move.
+- Workbook: a step-by-step checklist for handling a type of alert, so every analyst does it the same way.
+
+## How a workbook works
+ Look up the user, the computer and the IP.
+Check the logs and ask whether this is normal behavior
+Close it if it is harmless, or collect evidence and send it to L2 if it is not.
+
+## Hands-on
+I put the missing steps of a workbook in the right order using a drag-and-drop exercise.
+
+
+
+## Takeaway
+It is important to be able to follow a general workbook and know the framework for traiging alerts. Check if what you are 
+investigating is normal or not. Escalate to L2 if you don't know what you are doing or if the alert seems urgent. 
