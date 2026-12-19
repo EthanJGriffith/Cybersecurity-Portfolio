@@ -1,0 +1,24 @@
+# SOC Metrics and Objectives (TryHackMe)
+
+https://tryhackme.com/room/socmetricsobjectives
+
+Completed: 12/19/2026
+
+## What I learned
+- Alert count: how many alerts come in. Too many and real threats get missed. Too few can mean the tools are broken.
+- False positive rate: how many alerts turn out to be harmless. If it is too high, analysts stop paying attention.
+- Escalation rate: how many alerts L1 sends to L2.
+- Detection rate: how many real attacks the SOC actually catches. The goal is all of them.
+- SLA: the agreed promise for how fast and how often the SOC responds, for example 24/7.
+
+## The time metrics
+MTTD is how fast the tools spot an attack, MTTA is how fast an analyst starts looking at it, and MTTR is how fast the team stops it.
+
+## How to improve them
+Tune rules to cut noise, automate common alerts, and share the work evenly across analysts.
+
+## Hands-on
+As a SOC manager, I looked at three complaints, found which metric was the problem, picked a fix and gave it to the right person on the team.
+
+
+
