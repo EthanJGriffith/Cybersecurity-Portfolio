@@ -1,0 +1,23 @@
+# Introduction to SIEM (TryHackMe)
+
+https://tryhackme.com/room/introtosiem
+
+Completed: 12/20/2026
+
+## The problem
+Every computer, server, firewall and VPN keeps its own logs. They're all in different places and formats, and there are way too many to read by hand. One log on its own usually doesn't tell you much either.
+
+## So what's a SIEM?
+It's basically one place where all those logs end up. It pulls them in, cleans them up so they all look the same, connects the dots between them, and pings you when something looks off. You also get dashboards so you can see what's going on at a glance.
+
+## Where the logs come from
+Some come from the machines themselves (laptops and servers), and some come from the network (firewalls, IDS, routers, VPNs). They get sent in by agents, syslog, or just uploaded manually.
+
+## When an alert goes off
+Rules watch for stuff like a bunch of failed logins in a row. When one trips, you check it out, decide if it's real or a false alarm, tweak the rule if it's too noisy, and take action if it's real, like blocking an IP or isolating a computer.
+
+## The lab
+<!-- TODO(Ethan): one line on what you did in the lab. The room has you look at a triggered alert and its details in a SIEM dashboard. -->
+
+
+
