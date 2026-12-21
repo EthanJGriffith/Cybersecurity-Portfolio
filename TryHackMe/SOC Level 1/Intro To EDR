@@ -1,0 +1,23 @@
+# Introduction to EDR (TryHackMe)
+
+https://tryhackme.com/room/introductiontoedrs
+
+Completed: 12/20/2026
+
+## What I learned
+- EDR: Endpoint Detection and Response. It watches what happens on each computer, spots attacks and lets the SOC respond.
+- EDR vs. antivirus: antivirus mostly looks for known bad files. EDR watches behaviour, so it can catch new or hidden attacks too.
+- How it works: a small agent on each computer sends data to a central console, which links events together and raises alerts.
+- What it collects: programs that run, command lines, network connections, file changes and registry changes.
+- Limits: it only sees the computers it is on, not the wider network.
+
+## How it detects attacks
+It looks for odd behaviour, known bad signs (IOCs), MITRE ATT&CK techniques and patterns found by machine learning.
+
+## How it responds
+An analyst can cut a computer off the network, kill a process, quarantine a file or collect evidence, all from the console.
+
+## Hands-on
+I investigated a realistic alert in an EDR console by following the process tree to see what happened.
+
+
